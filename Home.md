@@ -1,5 +1,10 @@
 # RISCV 開放指令集處理器
 
 * https://github.com/riscv
+    * https://github.com/riscv/riscv-tools
+    * Spike, a RISC-V ISA Simulator -- https://github.com/riscv/riscv-isa-sim
+    * https://github.com/riscv/riscv-qemu
+    * https://github.com/riscv/riscv-opcodes/blob/master/opcodes
+    * https://github.com/riscv/riscv-gcc
 
 

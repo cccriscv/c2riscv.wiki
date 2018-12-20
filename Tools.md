@@ -13,3 +13,7 @@ $ git submodule update --init --recursive
 $ export RISCV=/path/to/install/riscv/toolchain
 $ ./build.sh
 ```
+
+## 參考文獻
+
+* RISC-V 初探 -- https://coldnew.github.io/c8717b7e/

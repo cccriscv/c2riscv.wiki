@@ -17,3 +17,5 @@ $ ./build.sh
 ## 參考文獻
 
 * RISC-V 初探 -- https://coldnew.github.io/c8717b7e/
+* 高魁良 (nonerkao) 與妖精共舞：在 RISC-V 架構上使用 GO 語言實作 binutils 工具包
+    * https://ithelp.ithome.com.tw/users/20103524/ironman/1348

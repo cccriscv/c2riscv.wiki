@@ -3,7 +3,7 @@
 
 ## 參考文獻
 
-* https://github.com/nasrat-v/nm_objdump
+* https://github.com/nasrat-v/nm_objdump (x86 與 x64 的 nm 與 objdump, 讚!)
 * https://github.com/nsarno/nm-objdump
 * https://github.com/Emeraude/nm-objdump
 * https://github.com/NonerKao/go-binutils

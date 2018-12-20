@@ -3,6 +3,7 @@
 * [指令集](InstructionSet)
 * [組合語言](Assembly)
 * [工具鏈](Tools)
+* [ELF 目的檔](Elf)
 * [Verilog 實作](Verilog)
 * [參考文獻](Reference)
 

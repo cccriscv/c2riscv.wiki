@@ -10,7 +10,9 @@ $ sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-d
 $ git clone https://github.com/riscv/riscv-tools.git
 $ cd riscv-tools
 $ git submodule update --init --recursive
-$ export RISCV=/path/to/install/riscv/toolchain
+$ pwd
+/root/riscv/riscv-tools
+$ export RISCV=/root/riscv/toolchain
 $ ./build.sh
 ```
 

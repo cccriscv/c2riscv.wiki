@@ -25,3 +25,6 @@
 * https://zh.wikipedia.org/wiki/RISC-V
 * 高魁良 (nonerkao) 與妖精共舞：在 RISC-V 架構上使用 GO 語言實作 binutils 工具包
     * https://ithelp.ithome.com.tw/users/20103524/ironman/1348
+* RISC-V 初探 -- https://coldnew.github.io/c8717b7e/
+* riscv-tools, RISC V 工具( GNU工具鏈，ISA模擬器，測試)
+    * https://hant.helplib.com/GitHub/article_101110

@@ -18,6 +18,7 @@
 * https://rv8.io/ -- RISC-V simulator for x86-64
     * https://rv8.io/isa.html -- RISC-V Instruction Set Reference
     * https://rv8.io/asm -- RISC-V Assembler Reference
-    * Code -- https://github.com/rv8-io/
+* Code -- https://github.com/rv8-io/
+    * https://github.com/rv8-io/rv8/blob/master/doc/pdf/riscv-instructions.pdf   
 
 

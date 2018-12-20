@@ -15,6 +15,8 @@
     * http://inst.eecs.berkeley.edu/~cs61c/resources/su18_lec/Lecture7.pdf
 * 18‐447 Lecture 2: RISC‐V Instruction Set Architecture
     * http://users.ece.cmu.edu/~jhoe/course/ece447/S18handouts/L02.pdf (讚!)
-* https://rv8.io/isa.html -- RISC-V simulator for x86-64
+* https://rv8.io/ -- RISC-V simulator for x86-64
+    * https://rv8.io/isa.html -- RISC-V Instruction Set Reference
+    * https://rv8.io/asm -- RISC-V Assembler Reference
 
 

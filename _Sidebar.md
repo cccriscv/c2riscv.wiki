@@ -5,3 +5,8 @@
 * [工具鏈](Tools)
 * [Verilog 實作](Verilog)
 
+## 自製工具鏈
+
+* [虛擬機](Vm)
+* [組譯器](Assembler)
+* [編譯器](Compiler)

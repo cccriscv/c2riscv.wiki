@@ -4,6 +4,7 @@
 * [組合語言](Assembly)
 * [工具鏈](Tools)
 * [Verilog 實作](Verilog)
+* [參考文獻](Reference)
 
 ## 自製工具鏈
 
@@ -11,3 +12,5 @@
 * [組譯器](Assembler)
 * [編譯器](Compiler)
 * [作業系統](Os)
+
+

@@ -11,6 +11,10 @@
     * https://www.csl.cornell.edu/courses/ece4750/handouts/ece4750-tinyrv-isa.txt
     * https://www.csl.cornell.edu/courses/ece4750/handouts/ece4750-T01-proc-concepts.pdf
 * https://content.riscv.org/wp-content/uploads/2017/05/riscv-spec-v2.2.pdf
+* RISC-V Instruction Formats
+    * http://inst.eecs.berkeley.edu/~cs61c/resources/su18_lec/Lecture7.pdf
+* 18‐447 Lecture 2: RISC‐V Instruction Set Architecture
+    * http://users.ece.cmu.edu/~jhoe/course/ece447/S18handouts/L02.pdf (讚!)
 
 
 

@@ -45,8 +45,8 @@ Hello RISC-V
 但是每次都要打 riscv64-unknown-elf-gcc 實在太長，於是我用 ln 指令設了 riscv64gcc 這個比較短的名稱以方便使用！
 
 ```
-csienqu-teacher:ccc csienqu$ ln -s /usr/local/bin/riscv64-unknown-elf-gcc /usr/local/bin/riscv64gcc
-csienqu-teacher:ccc csienqu$ riscv64gcc
+$ ln -s /usr/local/bin/riscv64-unknown-elf-gcc /usr/local/bin/riscv64gcc
+$ riscv64gcc
 riscv64gcc: fatal error: no input files
 compilation terminated.
 ```

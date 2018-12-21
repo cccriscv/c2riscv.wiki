@@ -34,4 +34,6 @@ $ brew install --cc=gcc-8 riscv-tools
     * https://ithelp.ithome.com.tw/users/20103524/ironman/1348
 * riscv-tools, RISC V 工具( GNU工具鏈，ISA模擬器，測試)
     * https://hant.helplib.com/GitHub/article_101110
+* 使用 Busybox 建立 RISC-V 的迷你系統
+    * https://coldnew.github.io/6cc46ece/
 

@@ -71,6 +71,16 @@ root@localhost:~/test/riscv/code/01-hello# spike -m128 pk hello.o
 Hello RISC-V
 ```
 
+## 組譯與連結
+
+使用 GNU 工具鏈的作法，我們可以這樣作：
+
+```
+$ riscv64-unknown-linux-gnu-as add.s -o add
+$ riscv64-unknown-linux-gnu-gcc -c main.c -o main.o
+$ riscv64-unknown-linux-gnu-ld --sysroot=/home/riscv/sysroot -dynamic-linker /lib/ld-linux-riscv64-lp64d.so.1 add.o main.o  -o main /home/riscv/sysroot/usr/lib/crt1.o -lc
+```
+
 ## 參考文獻
 
 * RISC-V 初探 -- https://coldnew.github.io/c8717b7e/

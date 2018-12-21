@@ -16,6 +16,17 @@ $ export RISCV=/root/riscv/toolchain
 $ ./build.sh
 ```
 
+iMac 安裝的例子
+
+參考： https://github.com/riscv/homebrew-riscv
+
+```
+$ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+$ brew tap riscv/riscv
+$ brew install riscv-tools
+$ brew install --cc=gcc-8 riscv-tools
+```
+
 ## 參考文獻
 
 * RISC-V 初探 -- https://coldnew.github.io/c8717b7e/

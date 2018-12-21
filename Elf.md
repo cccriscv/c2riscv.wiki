@@ -1,5 +1,7 @@
 # ELF 目的檔
 
+* [陳鍾誠:目的檔格式 (ELF)](http://sp1.wikidot.com/elfobjfile)
+
 * http://www.cirosantilli.com/elf-hello-world/
 * http://www.muppetlabs.com/~breadbox/software/tiny/
 * https://en.wikipedia.org/wiki/Executable_and_Linkable_Format

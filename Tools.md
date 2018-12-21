@@ -52,7 +52,25 @@ compilation terminated.
 ```
 
 這樣之後就會比較輕鬆了！
- 
+
+## 錯誤
+
+當我用雲端 linode 的 $5 美元主機安裝 riscv 時，用 gcc 編譯沒問題，但用 spike 執行時就有問題，錯誤如下：
+
+```
+root@localhost:~/test/riscv/code/01-hello# spike pk hello.o
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  couldn't allocate 2147483648 bytes of target memory
+Aborted (core dumped)
+```
+
+結果是我記憶體不夠，於是只好加參數 -m 限制記憶體，以下是一個範例！
+
+```
+root@localhost:~/test/riscv/code/01-hello# spike -m128 pk hello.o
+Hello RISC-V
+```
+
 ## 參考文獻
 
 * RISC-V 初探 -- https://coldnew.github.io/c8717b7e/

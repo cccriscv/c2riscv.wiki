@@ -2,7 +2,7 @@
 
 * https://github.com/cccbook/go-binutils/blob/master/rvgc/rvgc.go
 
-```
+```go
 
 func InstToBin(inst []string) ([]byte, elf.R_RISCV) {
 

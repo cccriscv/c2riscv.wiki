@@ -1,5 +1,9 @@
 # ELF 目的檔
 
+* http://www.cirosantilli.com/elf-hello-world/
+* http://www.muppetlabs.com/~breadbox/software/tiny/
+* https://en.wikipedia.org/wiki/Executable_and_Linkable_Format
+* https://github.com/BR903/ELFkickers
 * https://github.com/NonerKao/go-binutils
 * https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md
 

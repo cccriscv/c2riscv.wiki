@@ -27,6 +27,32 @@ $ brew install riscv-tools
 $ brew install --cc=gcc-8 riscv-tools
 ```
 
+安裝完之後就可以使用了！ 讓我們先從一個 C 語言的 hello 程式開始!
+
+## gcc 
+
+```
+$ cd code
+$ cd 01-hello/
+$ ls
+hello.c
+$ riscv64-unknown-elf-gcc -O2 -o hello hello.c
+$ spike pk hello
+bbl loader
+Hello RISC-V
+```
+
+但是每次都要打 riscv64-unknown-elf-gcc 實在太長，於是我用 ln 指令設了 riscv64gcc 這個比較短的名稱以方便使用！
+
+```
+csienqu-teacher:ccc csienqu$ ln -s /usr/local/bin/riscv64-unknown-elf-gcc /usr/local/bin/riscv64gcc
+csienqu-teacher:ccc csienqu$ riscv64gcc
+riscv64gcc: fatal error: no input files
+compilation terminated.
+```
+
+這樣之後就會比較輕鬆了！
+ 
 ## 參考文獻
 
 * RISC-V 初探 -- https://coldnew.github.io/c8717b7e/

@@ -5,6 +5,7 @@
 * [工具鏈](Tools)
 * [ELF 目的檔](Elf)
 * [Verilog 實作](Verilog)
+* [IDE 工具](Ide)
 * [參考文獻](Reference)
 
 ## C 語言自製工具

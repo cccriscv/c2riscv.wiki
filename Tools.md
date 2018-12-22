@@ -27,6 +27,10 @@ $ brew install riscv-tools
 $ brew install --cc=gcc-8 riscv-tools
 ```
 
+windows 安裝的例子:
+
+* 請參考 [RISC-V GNU Compiler Toolchain - How to compile on Windows](https://www.emdalo.com/posts/risc-v-gnu-compiler-toolchain-howto-compile-on-windows/)
+
 安裝完之後就可以使用了！ 讓我們先從一個 C 語言的 hello 程式開始!
 
 ## gcc 

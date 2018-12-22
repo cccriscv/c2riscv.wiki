@@ -34,6 +34,7 @@ $ ./build.sh
 windows 安裝的例子: 
 
 > 這個行不通! (git submodule update --init --recursive 永遠執行不完，安裝了 15 萬個檔 1.07GB 還結束不了) 
+> 猜測是因為 windows 沒有 hardlink, 因此將資料重複放在許多資料夾下，於是才會有這麼多檔案。
 
 <!--
 

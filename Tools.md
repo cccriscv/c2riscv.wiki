@@ -27,7 +27,12 @@ $ brew install riscv-tools
 $ brew install --cc=gcc-8 riscv-tools
 ```
 
-windows 安裝的例子:
+windows 安裝的例子: 
+
+
+這個行不通! (git submodule update --init --recursive 永遠執行不完，安裝了 15 萬個檔 1.07GB 還結束不了) 
+
+<!--
 
 * 請參考 [RISC-V GNU Compiler Toolchain - How to compile on Windows](https://www.emdalo.com/posts/risc-v-gnu-compiler-toolchain-howto-compile-on-windows/)
 
@@ -75,6 +80,7 @@ user@DESKTOP-96FRN6B MINGW32 ~
 $
 
 ``` 
+-->
 
 ## gcc 
 

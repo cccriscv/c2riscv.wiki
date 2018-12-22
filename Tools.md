@@ -2,6 +2,21 @@
 
 * https://github.com/riscv/riscv-tools
 
+經我測試，riscv-tools 最好的開發環境是 Mac，然後才是 Linux，而用 windows 則完全不行，別浪費時間了！
+
+推薦使用 Mac 開發。
+
+iMac 安裝的例子
+
+參考： https://github.com/riscv/homebrew-riscv
+
+```
+$ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+$ brew tap riscv/riscv
+$ brew install riscv-tools
+$ brew install --cc=gcc-8 riscv-tools
+```
+
 ubuntu 的安裝例子
 
 ```
@@ -16,21 +31,9 @@ $ export RISCV=/root/riscv/toolchain
 $ ./build.sh
 ```
 
-iMac 安裝的例子
-
-參考： https://github.com/riscv/homebrew-riscv
-
-```
-$ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
-$ brew tap riscv/riscv
-$ brew install riscv-tools
-$ brew install --cc=gcc-8 riscv-tools
-```
-
 windows 安裝的例子: 
 
-
-這個行不通! (git submodule update --init --recursive 永遠執行不完，安裝了 15 萬個檔 1.07GB 還結束不了) 
+> 這個行不通! (git submodule update --init --recursive 永遠執行不完，安裝了 15 萬個檔 1.07GB 還結束不了) 
 
 <!--
 

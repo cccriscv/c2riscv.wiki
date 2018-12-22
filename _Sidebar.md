@@ -7,7 +7,7 @@
 * [Verilog 實作](Verilog)
 * [參考文獻](Reference)
 
-## 自製工具鏈
+## C 語言工具鏈
 
 * [虛擬機](Vm)
 * [組譯器](Assembler)

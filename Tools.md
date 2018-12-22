@@ -36,6 +36,7 @@ windows 安裝的例子:
 ```
 $ pacman -S mingw-w64-i686-toolchain  然後選預設安裝
 $ pacman -S autoconf bison diffutils make tar texinfo  然後選 yes
+$ pacman -S git  然後選 yes
 $ pacman -S gcc  然後選 yes
 $ which gcc
 /usr/bin/gcc
@@ -47,9 +48,33 @@ COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-msys/7.3.0/lto-wrapper.exe
 配置為：/msys_scripts/gcc/src/gcc-7.3.0/configure --build=x86_64-pc-msys --prefix=/usr --libexecdir=/usr/lib --enable-bootstrap --enable-shared --enable-shared-libgcc --enable-static --enable-version-specific-runtime-libs --with-arch=x86-64 --with-tune=generic --disable-multilib --enable-__cxa_atexit --with-dwarf2 --enable-languages=c,c++,fortran,lto --enable-graphite --enable-threads=posix --enable-libatomic --enable-libcilkrts --enable-libgomp --enable-libitm --enable-libquadmath --enable-libquadmath-support --disable-libssp --disable-win32-registry --disable-symvers --with-gnu-ld --with-gnu-as --disable-isl-version-check --enable-checking=release --without-libiconv-prefix --without-libintl-prefix --with-system-zlib --enable-linker-build-id --with-default-libstdcxx-abi=gcc4-compatible
 執行緒模型：posix
 gcc version 7.3.0 (GCC)
+```
 
+改開啟 MSYS/MinGW 32 bit
 
 ```
+user@DESKTOP-96FRN6B MINGW32 ~
+$ git clone https://github.com/riscv/riscv-tools.git
+Cloning into 'riscv-tools'...
+remote: Enumerating objects: 4, done.
+remote: Counting objects: 100% (4/4), done.
+remote: Compressing objects: 100% (4/4), done.
+remote: Total 1152 (delta 1), reused 1 (delta 0), pack-reused 1148
+Receiving objects: 100% (1152/1152), 351.02 KiB | 105.00 KiB/s, done.
+Resolving deltas: 100% (566/566), done.
+
+user@DESKTOP-96FRN6B MINGW32 ~
+$ pwd
+/home/user
+
+user@DESKTOP-96FRN6B MINGW32 ~
+$ which gcc
+/mingw32/bin/gcc
+
+user@DESKTOP-96FRN6B MINGW32 ~
+$
+
+``` 
 
 ## gcc 
 

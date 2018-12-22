@@ -31,9 +31,29 @@ windows 安裝的例子:
 
 * 請參考 [RISC-V GNU Compiler Toolchain - How to compile on Windows](https://www.emdalo.com/posts/risc-v-gnu-compiler-toolchain-howto-compile-on-windows/)
 
-安裝完之後就可以使用了！ 讓我們先從一個 C 語言的 hello 程式開始!
+先安裝 http://www.msys2.org/ 之後，然後打開 MSYS2/MSYS 執行下列指令！
+
+```
+$ pacman -S mingw-w64-i686-toolchain  然後選預設安裝
+$ pacman -S autoconf bison diffutils make tar texinfo  然後選 yes
+$ pacman -S gcc  然後選 yes
+$ which gcc
+/usr/bin/gcc
+$ gcc -v
+使用內建 specs。
+COLLECT_GCC=gcc
+COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-msys/7.3.0/lto-wrapper.exe
+目的：x86_64-pc-msys
+配置為：/msys_scripts/gcc/src/gcc-7.3.0/configure --build=x86_64-pc-msys --prefix=/usr --libexecdir=/usr/lib --enable-bootstrap --enable-shared --enable-shared-libgcc --enable-static --enable-version-specific-runtime-libs --with-arch=x86-64 --with-tune=generic --disable-multilib --enable-__cxa_atexit --with-dwarf2 --enable-languages=c,c++,fortran,lto --enable-graphite --enable-threads=posix --enable-libatomic --enable-libcilkrts --enable-libgomp --enable-libitm --enable-libquadmath --enable-libquadmath-support --disable-libssp --disable-win32-registry --disable-symvers --with-gnu-ld --with-gnu-as --disable-isl-version-check --enable-checking=release --without-libiconv-prefix --without-libintl-prefix --with-system-zlib --enable-linker-build-id --with-default-libstdcxx-abi=gcc4-compatible
+執行緒模型：posix
+gcc version 7.3.0 (GCC)
+
+
+```
 
 ## gcc 
+
+安裝完之後就可以使用了！ 讓我們先從一個 C 語言的 hello 程式開始!
 
 ```
 $ cd code

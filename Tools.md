@@ -143,6 +143,8 @@ $ riscv64-unknown-linux-gnu-ld --sysroot=/home/riscv/sysroot -dynamic-linker /li
 ## 指定指令集
 
 * https://sea-region.github.com/riscv/riscv-gnu-toolchain/issues/388
+* https://github.com/riscv/riscv-gnu-toolchain/issues/98
+* https://gcc.gnu.org/onlinedocs/gcc/RISC-V-Options.html (gcc 官方）
 
 ```
 riscv32-unknown-elf-gcc -Wall -O0 -march=rv32i hello.c -o hello

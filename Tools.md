@@ -140,6 +140,15 @@ $ riscv64-unknown-linux-gnu-gcc -c main.c -o main.o
 $ riscv64-unknown-linux-gnu-ld --sysroot=/home/riscv/sysroot -dynamic-linker /lib/ld-linux-riscv64-lp64d.so.1 add.o main.o  -o main /home/riscv/sysroot/usr/lib/crt1.o -lc
 ```
 
+## 指定指令集
+
+* https://sea-region.github.com/riscv/riscv-gnu-toolchain/issues/388
+
+```
+riscv32-unknown-elf-gcc -Wall -O0 -march=rv32i hello.c -o hello
+riscv32-unknown-elf-objdump -d hello > hello.dump
+```
+
 ## 參考文獻
 
 * RISC-V 初探 -- https://coldnew.github.io/c8717b7e/

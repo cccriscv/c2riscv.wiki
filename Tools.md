@@ -14,7 +14,7 @@ iMac 安裝的例子
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 $ brew tap riscv/riscv
 $ brew install riscv-tools
-$ brew install --cc=gcc-8 riscv-tools
+$ brew test riscv-tools
 ```
 
 ubuntu 的安裝例子

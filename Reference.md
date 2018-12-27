@@ -2,7 +2,8 @@
 
 ## 書籍
 
-* RISCV-手冊 -- http://riscvbook.com/chinese/
+* RISCV 手冊(中文版) -- http://riscvbook.com/chinese/
+    * 目前看到第二章結束 40 頁
 * 紙本書 : [手把手教你設計 CPU-RISC-V 處理器篇 手把手教你设计CPU-RISC-V处理器篇](https://www.tenlong.com.tw/products/9787115480521)
     * 程式: https://github.com/SI-RISCV/e200_opensource
 * 高魁良 (nonerkao) 與妖精共舞：在 RISC-V 架構上使用 GO 語言實作 binutils 工具包

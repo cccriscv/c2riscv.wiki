@@ -1,5 +1,15 @@
 # RISCV 參考文獻
 
+## 書籍
+
+* RISCV-手冊 -- http://riscvbook.com/chinese/
+* 紙本書 : [手把手教你設計 CPU-RISC-V 處理器篇 手把手教你设计CPU-RISC-V处理器篇](https://www.tenlong.com.tw/products/9787115480521)
+    * 程式: https://github.com/SI-RISCV/e200_opensource
+* 高魁良 (nonerkao) 與妖精共舞：在 RISC-V 架構上使用 GO 語言實作 binutils 工具包
+    * https://ithelp.ithome.com.tw/users/20103524/ironman/1348
+
+## 文件
+
 * RISC-V Software Ecosystem Overview
     * https://github.com/riscv/riscv-wiki/wiki/RISC-V-Software-Status#operating-systems
 * https://github.com/riscv
@@ -22,11 +32,7 @@
     * https://rv8.io/isa.html -- RISC-V Instruction Set Reference
     * https://rv8.io/asm -- RISC-V Assembler Reference
     * https://github.com/rv8-io/rv8/blob/master/doc/pdf/riscv-instructions.pdf   
-* 紙本書 : [手把手教你設計 CPU-RISC-V 處理器篇 手把手教你设计CPU-RISC-V处理器篇](https://www.tenlong.com.tw/products/9787115480521)
-    * 程式: https://github.com/SI-RISCV/e200_opensource
 * https://zh.wikipedia.org/wiki/RISC-V
-* 高魁良 (nonerkao) 與妖精共舞：在 RISC-V 架構上使用 GO 語言實作 binutils 工具包
-    * https://ithelp.ithome.com.tw/users/20103524/ironman/1348
 * 系統架構秘辛：了解RISC-V 架構底層除錯器的秘密！
     * https://ithelp.ithome.com.tw/users/20107327/ironman/1359
 * RISC-V 初探 -- https://coldnew.github.io/c8717b7e/

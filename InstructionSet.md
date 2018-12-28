@@ -12,18 +12,18 @@ sub      | SUB                     | R   | 0000011    | 0x0    | 0x20   | rd = r
 xor      | XOR                     | R   | 0000011    | 0x4    | 0x00   | rd = rs1 \^{ rs2            |
 or       | OR                      | R   | 0000011    | 0x6    | 0x00   | rd = rs1 | rs2               |
 and      | AND                     | R   | 0000011    | 0x7    | 0x00   | rd = rs1 \& rs2              |
-sll      | Shift Left Logical      | R   | 0000011    | 0x1    | 0x00   | rd = rs1 \verb|<<| rs2       |
-srl      | Shift Right Logical     | R   | 0000011    | 0x2    | 0x00   | rd = rs1 \verb|>>| rs2       |
-sra      | Shift Right Arith*      | R   | 0000011    | 0x3    | 0x20   | rd = rs1 \verb|>>| rs2       | msb-extends
+sll      | Shift Left Logical      | R   | 0000011    | 0x1    | 0x00   | rd = rs1 << rs2       |
+srl      | Shift Right Logical     | R   | 0000011    | 0x2    | 0x00   | rd = rs1 >> rs2       |
+sra      | Shift Right Arith*      | R   | 0000011    | 0x3    | 0x20   | rd = rs1 >> rs2       | msb-extends
 slt      | Set Less Than           | R   | 0110011    | 0x2    |        | rd = (rs1 < rs2)?1:0         |
 sltu     | Set Less Than (U)       | R   | 0110011    | 0x3    |        | rd = (rs1 < rs2)?1:0         | zero-extends
 addi     | ADD Immediate           | I   | 0010011    | 0x0    | 0x00   | rd = rs1 + imm               |
-xori     | XOR Immediate           | I   | 0010011    | 0x0    | 0x00   | rd = rs1 \^{ imm            |
+xori     | XOR Immediate           | I   | 0010011    | 0x0    | 0x00   | rd = rs1 ^ imm            |
 ori      | OR Immediate            | I   | 0010011    | 0x0    | 0x00   | rd = rs1 | imm               |
-andi     | AND Immediate           | I   | 0010011    | 0x0    | 0x00   | rd = rs1 \& imm              |
-slli     | Shift Left Logical Imm  | I   | 0010011    | 0x1    | 0x00   | rd = rs1 \verb|<<| imm       |
-srli     | Shift Right Logical Imm | I   | 0010011    | 0x1    | 0x00   | rd = rs1 \verb|>>| imm       |
-srai     | Shift Right Arith Imm   | I   | 0010011    | 0x3    | 0x20   | rd = rs1 \verb|>>| imm       | msb-extends
+andi     | AND Immediate           | I   | 0010011    | 0x0    | 0x00   | rd = rs1 & imm              |
+slli     | Shift Left Logical Imm  | I   | 0010011    | 0x1    | 0x00   | rd = rs1 << imm       |
+srli     | Shift Right Logical Imm | I   | 0010011    | 0x1    | 0x00   | rd = rs1 >> imm       |
+srai     | Shift Right Arith Imm   | I   | 0010011    | 0x3    | 0x20   | rd = rs1 >> imm       | msb-extends
 slti     | Set Less Than Imm       | I   | 0010011    | 0x2    |        | rd = (rs1 < imm)?1:0         |
 sltiu    | Set Less Than Imm (U)   | I   | 0010011    | 0x3    |        | rd = (rs1 < imm)?1:0         | zero-extends
 lb       | Load Byte               | I   | 0000011    | 0x0    |        | rd = M[rs1+imm][0:7]         |
@@ -36,14 +36,14 @@ sh       | Store Half              | S   | 0100011    | 0x1    |        | M[rs1+
 sw       | Store Word              | S   | 0100011    | 0x2    |        | M[rs1+imm][0:31] = rs2[0:31] |
 beq      | Branch ==               | B   | 1100011    | 0x0    |        | if(rs1 == rs2) PC += imm     |
 bne      | Branch !=               | B   | 1100011    | 0x1    |        | if(rs1 != rs2) PC += imm     |
-blt      | Branch <                | B   | 1100011    | 0x4    |        | if(rs1 < \enspace rs2) PC += imm |
+blt      | Branch <                | B   | 1100011    | 0x4    |        | if(rs1 < rs2) PC += imm |
 bge      | Branch $\leq$           | B   | 1100011    | 0x5    |        | if(rs1 >= rs2) PC += imm     |
-bltu     | Branch < (U)            | B   | 1100011    | 0x6    |        | if(rs1 < \enspace rs2) PC += imm | zero-extends
+bltu     | Branch < (U)            | B   | 1100011    | 0x6    |        | if(rs1 < rs2) PC += imm | zero-extends
 bgeu     | Branch $\geq$ (U)       | B   | 1100011    | 0x7    |        | if(rs1 >= rs2) PC += imm     | zero-extends
 jal      | Jump And Link           | J   | 1101111    |        |        | rd = PC+4; PC += imm         |
 jalr     | Jump And Link Reg       | I   | 1100111    | 0x0    |        | rd = PC+4; PC = rs1 + imm    |
-lui      | Load Upper Imm          | U   | 0110111    |        |        | rd = imm \verb|<<| 12        |
-auipc    | Add Upper Imm to PC     | U   | 0010111    |        |        | rd = PC + (imm \verb|<<| 12) |
+lui      | Load Upper Imm          | U   | 0110111    |        |        | rd = imm <<| 12        |
+auipc    | Add Upper Imm to PC     | U   | 0010111    |        |        | rd = PC + (imm <<| 12) |
 ecall    | Environment Call        | I   | 1110011    | 0x0    | 0x00   | Transfer control to OS       | imm: 0x000
 ebreak   | Environment Break       | I   | 1110011    | 0x0    | 0x00   | Transfer control to debugger | imm: 0x001
 

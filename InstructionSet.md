@@ -1,6 +1,6 @@
 # RISCV 指令集
 
-* [RISCV : Instruction Set](https://github.com/KestrelComputer/polaris/blob/master/processor/docs/instruction-set.md)
+以下表格修改自 -- https://github.com/jameslzhu/riscv-card/blob/master/riscv-card.pdf
 
 ## 暫存器
 
@@ -450,9 +450,9 @@ fence | fence iorw, iorw | Fence on all memory and I/O
 
 ## 參考文獻
 
-* https://github.com/jameslzhu/riscv-card/blob/master/riscv-card.pdf
-    * 本文主要來源
 * https://github.com/rv8-io/rv8/blob/master/doc/pdf/riscv-instructions.pdf
+* [RISCV : Instruction Set](https://github.com/KestrelComputer/polaris/blob/master/processor/docs/instruction-set.md)
+
 
 <!--
 

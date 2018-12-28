@@ -2,6 +2,8 @@
 
 ## 書籍
 
+* [Computer Organization and Design RISC-V Edition](https://www.tenlong.com.tw/products/9780128122754)
+    * http://staff.ustc.edu.cn/~llxx/cod/reference_books_tools/Computer%20Organization%20and%20Design%20RISC-V%20edition.pdf
 * RISCV 手冊(中文版) -- http://riscvbook.com/chinese/
     * 目前看到第二章結束 40 頁
 * 紙本書 : [手把手教你設計 CPU-RISC-V 處理器篇 手把手教你设计CPU-RISC-V处理器篇](https://www.tenlong.com.tw/products/9787115480521)

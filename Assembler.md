@@ -2,6 +2,8 @@
 
 ## 範例
 
+ADD :  R-type
+
 ```
 add x9, x20, x21
 
@@ -12,6 +14,26 @@ Func7   rs2   rs1    func3 rd    opcode
 0000000 10101 10100  000   01001 0110011
 ```
 
+LD :  S-Type load double words
+
+```
+ld x9, 64(x22) 
+
+
+Immediate[11:5]   rs2   rs1    func3 Immediate[4:0] opcode
+7bits             5bits 5bits  3bits 5bits          7bits
+0000000           10101 10100  000   01001          0000011
+```
+
+SLLI : 
+
+```
+SLLI:  slli x11, x19, 4  // reg x11 = reg x19 << 4 bits
+
+0000000 shamt rs1   001   rd   0010011 
+0       4     19      1   11   19
+0000000 0100  10011 001 01101  0010011  
+```
 
 ## 方法
 

@@ -1,5 +1,21 @@
 # RISCV 組譯器
 
+## 範例
+
+```
+add x9, x20, x21
+
+0 21 20 0 9 15
+
+Func7   rs2   rs1    func3 rd    opcode
+7bits   5bits 5bits  3bits 5bits 7bits
+0000000 10101 10100  000   01001 0110011
+```
+
+
+## 方法
+
+
 * https://github.com/cccbook/go-binutils/blob/master/rvgc/rvgc.go
 
 ```go
